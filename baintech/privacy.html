@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Baintech BMS</title>
+<meta name="description" content="Privacy policy for the Baintech BMS iOS app. The app does not collect personal information: Bluetooth battery data is processed and stored on your device only.">
+<style>
+  :root{
+    --bg:#ffffff; --fg:#16191d; --muted:#5c6772; --line:#e3e7ec;
+    --card:#f7f8fa; --accent:#0f1216; --accent-fg:#ffffff; --link:#0b5cad;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c1014; --fg:#e8edf2; --muted:#9aa7b4; --line:#232a32;
+      --card:#121821; --accent:#e8edf2; --accent-fg:#0c1014; --link:#6fb0ff;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    padding:0 20px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto}
+  header{padding:56px 0 28px;border-bottom:1px solid var(--line);margin-bottom:34px}
+  .brandmark{
+    display:inline-block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--muted);margin-bottom:14px
+  }
+  h1{font-size:31px;line-height:1.25;margin:0 0 12px;letter-spacing:-.01em}
+  .meta{font-size:14px;color:var(--muted)}
+  .meta span{display:inline-block;margin-right:18px}
+  .lede{
+    background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:18px 20px;margin:28px 0 34px;font-size:16px
+  }
+  .lede strong{display:block;margin-bottom:6px;font-size:15px;letter-spacing:.02em}
+  h2{font-size:19px;margin:38px 0 10px;letter-spacing:-.01em}
+  h3{font-size:16px;margin:22px 0 6px}
+  p{margin:10px 0}
+  ul{margin:10px 0;padding-left:22px}
+  li{margin:6px 0}
+  a{color:var(--link);text-decoration:none;border-bottom:1px solid transparent}
+  a:hover{border-bottom-color:var(--link)}
+  table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+  th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-weight:600;width:38%;color:var(--fg)}
+  td{color:var(--muted)}
+  .note{font-size:14px;color:var(--muted);border-left:2px solid var(--line);padding-left:14px;margin:16px 0}
+  .zh{margin-top:56px;padding-top:30px;border-top:1px solid var(--line)}
+  footer{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+  .btn{
+    display:inline-block;background:var(--accent);color:var(--accent-fg);
+    padding:11px 20px;border-radius:8px;font-size:15px;margin:8px 10px 0 0
+  }
+  @media print{
+    body{padding:0;color:#000;background:#fff}
+    header{padding-top:0}.lede,.btn{display:none}
+    a{color:#000}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brandmark">Baintech BMS · iOS</div>
+  <h1>Privacy Policy</h1>
+  <div class="meta">
+    <span>Effective date: 5 December 2026</span>
+    <span>Applies to: Baintech BMS (iOS), version 1.0</span>
+  </div>
+</header>
+
+<div class="lede">
+  <strong>In short</strong>
+  Baintech BMS does not collect, transmit or sell personal information. Battery data is read from your
+  battery over Bluetooth and kept on your own device. There is no account, no login, no analytics and no
+  advertising. We operate no server that receives data from the app.
+</div>
+
+<h2>1. Who we are</h2>
+<p>
+  The Baintech BMS app is published on the Apple App Store by <strong>SUNFRT Pty Ltd</strong>
+  (ABN&nbsp;119&nbsp;338&nbsp;671), trading as <strong>Bainbridge Technologies</strong> / Baintech
+  (“we”, “us”). Baintech is an Australian business based in Queensland.
+</p>
+<p>
+  This policy explains how the app handles information. It should be read together with our general
+  company privacy policy at
+  <a href="https://baintech.com.au/privacy-policy">baintech.com.au/privacy-policy</a>, which covers
+  personal information you give us as a customer (for example when you contact sales or support).
+</p>
+
+<h2>2. What the app does</h2>
+<p>
+  Baintech BMS connects to Baintech lithium battery management systems (BMS) over Bluetooth Low Energy
+  to display state of charge, cell voltages, temperature, protection status and similar telemetry, to
+  adjust battery parameters when you choose to, and to perform firmware updates over the air.
+</p>
+<p>
+  All of this happens directly between your iPhone and your battery. The app does not require an internet
+  connection to work, and it does not send battery data anywhere.
+</p>
+
+<h2>3. Information the app handles</h2>
+<table>
+  <tr>
+    <th>Battery telemetry</th>
+    <td>Read from the BMS over Bluetooth (state of charge, cell voltages, current, temperature, protection
+        flags, cycle count, firmware version). Processed on the device to render the screens you see.</td>
+  </tr>
+  <tr>
+    <th>Device and app preferences</th>
+    <td>Language, theme, your last connected battery, and whether you have completed onboarding are stored
+        locally in iOS standard preferences (<code>UserDefaults</code>) so the app behaves the same next
+        launch.</td>
+  </tr>
+  <tr>
+    <th>Recorded logs and exports</th>
+    <td>If you start recording, telemetry is written to files inside the app's own storage. You can delete
+        them at any time, and they leave the device only if you explicitly share or export them.</td>
+  </tr>
+  <tr>
+    <th>Diagnostics</th>
+    <td>You may generate a diagnostics summary and share it with us when requesting support. This is always
+        started by you through the iOS share sheet.</td>
+  </tr>
+</table>
+<p class="note">
+  We do not receive any of the above automatically. Nothing is uploaded, and no copy exists on our side
+  unless you deliberately send it to us (for example by email when asking for help).
+</p>
+
+<h2>4. Permissions the app requests</h2>
+<table>
+  <tr>
+    <th>Bluetooth</th>
+    <td>Required to discover and connect to your battery. Used only for that purpose, and only while the app
+        is in use or connected to a battery.</td>
+  </tr>
+  <tr>
+    <th>Camera</th>
+    <td>Optional. Used only if you choose to scan the QR code printed on a battery label. Images are
+        processed on the device and are not stored or transmitted.</td>
+  </tr>
+</table>
+<p>
+  The app does not request access to your contacts, photos, location, microphone, health data, or the
+  advertising identifier (IDFA), and it does not ask for permission to track you across other apps or
+  websites.
+</p>
+
+<h2>5. No third parties, no tracking, no advertising</h2>
+<ul>
+  <li>No analytics, crash-reporting, attribution or advertising SDKs are included.</li>
+  <li>No advertising identifier is read, and no App Tracking Transparency prompt is shown because the app
+      does not track you.</li>
+  <li>No data is shared with, or sold to, any third party.</li>
+  <li>The only external link in the app is this privacy policy, which opens in your browser.</li>
+</ul>
+<p>
+  Distribution itself is handled by Apple. Apple may collect information about App Store downloads and
+  usage under
+  <a href="https://www.apple.com/legal/privacy/">Apple's own privacy policy</a>; that is outside our
+  control and outside the scope of this policy.
+</p>
+
+<h2>6. Storage, retention and deletion</h2>
+<p>
+  Everything the app stores lives in its own sandbox on your device and is retained until you delete it.
+  Deleting the app removes all of it. To clear recorded logs without uninstalling, use the delete action
+  in the app's recording list.
+</p>
+
+<h2>7. Children</h2>
+<p>
+  The app is a tool for installing and servicing batteries. It is not directed at children and we do not
+  knowingly collect information from children.
+</p>
+
+<h2>8. Your rights</h2>
+<p>
+  Because we do not hold personal information collected through the app, there is generally nothing for us
+  to access, correct or delete on your behalf. If you have sent us information directly (for example a
+  support email with a diagnostics file), you may ask us to access or delete it at any time by writing to
+  the address below.
+</p>
+<p>
+  We handle personal information in accordance with the Australian <em>Privacy Act 1988</em> (Cth) and the
+  Australian Privacy Principles. If you believe we have not met those obligations, please contact us first
+  so we can resolve it. You may also complain to the Office of the Australian Information Commissioner
+  (<a href="https://www.oaic.gov.au">oaic.gov.au</a>).
+</p>
+
+<h2>9. Changes to this policy</h2>
+<p>
+  If the app's data practices change, we will update this page and change the effective date above. Material
+  changes will also be noted in the App Store release notes for the version concerned.
+</p>
+
+<h2>10. Contact</h2>
+<p>
+  Questions about this policy or about privacy in the app:<br>
+  Email <a href="mailto:sales@baintech.com.au">sales@baintech.com.au</a><br>
+  Phone +61 7 3389 0488<br>
+  Post: Bainbridge Technologies, PO Box 7222, Hemmant QLD 4174, Australia
+</p>
+
+<div class="zh">
+  <h2>中文摘要（仅供参考，以英文正文为准）</h2>
+  <p>
+    Baintech BMS 是一款通过蓝牙连接并管理 Baintech 锂电池 BMS 的工具应用，由 SUNFRT Pty Ltd（交易名
+    Bainbridge Technologies / Baintech）在 App Store 发布。
+  </p>
+  <ul>
+    <li><strong>不收集个人信息</strong>：没有账号、没有登录、不上传任何数据；我们不运营接收 App 数据的服务器。</li>
+    <li><strong>蓝牙数据仅在本机处理</strong>：电量、单体电压、温度、保护状态等由手机直接从电池读取并在本机显示。</li>
+    <li><strong>本地存储</strong>：语言、主题、上次连接的电池、录制日志保存在 App 自己的沙盒内，卸载即清除。</li>
+    <li><strong>导出由你发起</strong>：录制文件与诊断信息只有在你主动通过系统分享面板发送时才会离开手机。</li>
+    <li><strong>无统计、无广告、无追踪</strong>：不含任何第三方分析或广告 SDK，不读取 IDFA，不跨 App 追踪。</li>
+    <li><strong>权限</strong>：蓝牙用于连接电池；相机仅在你选择扫描电池二维码时使用，图像不保存、不上传。</li>
+  </ul>
+  <p>
+    如需行使查阅或删除已主动发送给我们的资料的权利，可发邮件至
+    <a href="mailto:sales@baintech.com.au">sales@baintech.com.au</a>。
+  </p>
+</div>
+
+<footer>
+  <p>
+    Baintech BMS Privacy Policy · Effective 5 December 2026 ·
+    <a href="./">Baintech BMS support page</a>
+  </p>
+  <p>© 2026 SUNFRT Pty Ltd trading as Bainbridge Technologies. All rights reserved.</p>
+</footer>
+
+</div>
+</body>
+</html>
