@@ -121,9 +121,9 @@
 <h3>4.2 Preferences and connection records</h3>
 <p>
   The App stores a limited set of settings in the iOS standard preferences store
-  (<code>UserDefaults</code>), namely language selection, display preferences, the identifier of the last
-  connected battery, and whether introductory information has been shown. These values are used solely to
-  restore the App to its previous state on next launch.
+  (<code>UserDefaults</code>), namely language selection, display and operating preferences, and the
+  identifier of the last connected battery. These values are used solely to restore the App to its
+  previous state on next launch.
 </p>
 
 <h3>4.3 User-initiated recordings</h3>
@@ -144,6 +144,15 @@
 <p>
   Where the user chooses to scan a QR code printed on a battery label, the camera image is processed in
   memory for that purpose and is not stored or transmitted.
+</p>
+
+<h3>4.6 Firmware update records</h3>
+<p>
+  Where the user performs a firmware update, the App records the outcome on the device — the battery
+  name and identifier, the firmware versions before and after the update, and whether the update
+  succeeded. These records are kept for up to 30 days for the purpose of verifying an upgrade and
+  supporting the user, and are then removed automatically. They remain on the device and are not
+  transmitted to us.
 </p>
 
 <h2>5. Device permissions</h2>
