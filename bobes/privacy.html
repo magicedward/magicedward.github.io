@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — BOBES Connect</title>
+<meta name="description" content="Privacy Policy for the BOBES Connect iOS application.">
+<style>
+  :root{
+    --bg:#ffffff; --fg:#14171b; --muted:#58626d; --line:#dfe4ea;
+    --rule:#0f1216; --link:#0b5cad; --box:#f6f7f9;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0b0f13; --fg:#e6ebf1; --muted:#98a5b2; --line:#232b34;
+      --rule:#e6ebf1; --link:#6fb0ff; --box:#111821;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font:16px/1.72 -apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+    padding:0 22px 88px;
+  }
+  .wrap{max-width:720px;margin:0 auto}
+
+  header{padding:64px 0 30px}
+  .org{
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);
+    padding-bottom:12px;border-bottom:1px solid var(--rule)
+  }
+  h1{
+    font:600 30px/1.25 Georgia,"Times New Roman",serif;
+    margin:26px 0 6px;letter-spacing:-.01em
+  }
+  .doc-type{font-size:15px;color:var(--muted);margin:0}
+
+  h2{
+    font:600 17px/1.4 Georgia,"Times New Roman",serif;
+    margin:40px 0 10px;padding-bottom:7px;border-bottom:1px solid var(--line)
+  }
+  h3{font-size:15.5px;margin:22px 0 4px;font-weight:600}
+  p{margin:10px 0}
+  ol,ul{margin:10px 0;padding-left:24px}
+  li{margin:7px 0}
+  a{color:var(--link);text-decoration:none;border-bottom:1px solid transparent}
+  a:hover{border-bottom-color:var(--link)}
+
+  .note{
+    background:var(--box);border-left:3px solid var(--rule);
+    padding:16px 18px;margin:24px 0;font-size:15px
+  }
+  .note p{margin:0}
+
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px}
+  th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-weight:600;width:40%}
+  td{color:var(--muted)}
+
+  .sig{margin:26px 0 0;font-size:15px;line-height:1.9}
+  footer{
+    margin-top:60px;padding-top:22px;border-top:1px solid var(--rule);
+    font-size:13px;color:var(--muted)
+  }
+  footer p{margin:4px 0}
+  @media print{
+    body{padding:0;background:#fff;color:#000}
+    header{padding-top:0}
+    a{color:#000;border:0}
+    .note{background:#f4f4f4}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="org">BOBES</div>
+  <h1>Privacy Policy</h1>
+  <p class="doc-type">BOBES Connect — iOS application</p>
+</header>
+
+<h2>1. Introduction</h2>
+<p>
+  This Privacy Policy explains how Dongguan BOBES New Energy Technology Co., Ltd. (“BOBES”, “we”)
+  handles information in connection with the <strong>BOBES Connect</strong> application for iOS
+  (“the App”). It applies to the App and to support provided in connection with it.
+</p>
+
+<h2>2. Publisher</h2>
+<p>
+  The App is published on the Apple App Store by Dongguan BOBES New Energy Technology Co., Ltd.
+  (东莞市博贝斯新能源科技有限公司), under the BOBES brand.
+</p>
+
+<h2>3. Summary</h2>
+<div class="note">
+  <p>
+    Battery monitoring works entirely on your device: no account, no analytics, no advertising, and no
+    telemetry is transmitted while you use the monitoring features. Data leaves your device only when you
+    choose to use the <strong>battery passport</strong> feature, which uploads readings for the battery you
+    register to BOBES’s passport service (clause 6). You can use the monitoring features without ever
+    enabling it.
+  </p>
+</div>
+
+<h2>4. Information processed on the user’s device</h2>
+<p>
+  The information described in this clause is processed locally and remains within the App’s sandboxed
+  container on the user’s device. It is not transmitted to us or to third parties unless the user
+  explicitly submits it under clause 6.
+</p>
+
+<h3>4.1 Battery telemetry</h3>
+<p>
+  Telemetry is read from the connected battery management system (“BMS”) over Bluetooth Low Energy and
+  processed in memory to render the App interface — state of charge, pack voltage, current, remaining
+  capacity, cell voltages and balancing state, temperature, protection flags and cycle count. It is not
+  retained after the session unless the user initiates recording under clause 4.4.
+</p>
+
+<h3>4.2 Preferences and connection records</h3>
+<p>
+  The App stores a limited set of settings in the iOS standard preferences store
+  (<code>UserDefaults</code>), namely language selection, appearance (light or dark), operating
+  preferences, and the identifier and advertised name of batteries you have saved. These values are used
+  solely to restore the App to its previous state on next launch.
+</p>
+
+<h3>4.3 Battery passport credentials</h3>
+<p>
+  Where the battery passport feature is used, the access credentials issued to you by BOBES (client
+  identifier, client secret and service address) are stored in the iOS Keychain on your device. Any value
+  you enter to override the built-in default replaces the default only for your device and is likewise
+  stored in the Keychain. Credentials are used solely to authenticate requests to the passport service.
+</p>
+
+<h3>4.4 User-initiated recordings</h3>
+<p>
+  Where the user starts a recording, battery telemetry is written to files within the App’s own storage and
+  can be exported as CSV through the iOS share sheet. Such files remain on the device until the user
+  deletes them within the App or removes the App from the device.
+</p>
+
+<h3>4.5 Diagnostic information</h3>
+<p>
+  The user may generate a diagnostic summary for the purpose of obtaining technical support. The summary
+  is created on the device and is disclosed only where the user elects to send it, for example through the
+  iOS share sheet or by email.
+</p>
+
+<h3>4.6 Label scanning</h3>
+<p>
+  Where the user chooses to scan a QR code printed on a battery label, the camera image is processed in
+  memory for that purpose and is not stored or transmitted.
+</p>
+
+<h3>4.7 Firmware update records</h3>
+<p>
+  Where the user performs a firmware update, the App records the outcome on the device — the battery name
+  and identifier, the firmware versions before and after the update, and whether the update succeeded.
+  These records are kept on the device for the purpose of verifying an upgrade and supporting the user, and
+  are not transmitted to us except as part of a passport reading under clause 6.
+</p>
+
+<h2>5. Device permissions</h2>
+<table>
+  <tr>
+    <th>Bluetooth</th>
+    <td>Required for the App’s core function. Used solely to discover, connect to and communicate with the
+        BMS while the App is in use or connected to a battery.</td>
+  </tr>
+  <tr>
+    <th>Camera</th>
+    <td>Optional. Used solely where the user elects to scan a QR code on a battery label.</td>
+  </tr>
+  <tr>
+    <th>Network access</th>
+    <td>Optional. Used solely for the battery passport feature described in clause 6. Monitoring,
+        recording and firmware updates work without network access.</td>
+  </tr>
+</table>
+<p>
+  The App does not request access to contacts, photographs, location, microphone or health data, and does
+  not access the advertising identifier. The App does not request permission to track the user across
+  applications or websites owned by other companies.
+</p>
+
+<h2>6. Battery passport feature (data transmitted to BOBES)</h2>
+<p>
+  The battery passport is an optional traceability feature. It is used only when you open the passport
+  screen and query, bind or upload for a specific battery using credentials issued by BOBES.
+</p>
+
+<h3>6.1 What is transmitted</h3>
+<table>
+  <tr><th>Battery identifier</th>
+      <td>The passport battery identifier and the BMS Bluetooth device identifier, together with the
+          source from which the identifier was obtained (for example the battery label or the BMS).</td></tr>
+  <tr><th>Reading records</th>
+      <td>Sample timestamp and time source, protocol (BLE), BMS firmware version, and the decoded
+          telemetry for that sample — voltage, current, state of charge, temperature, cell voltages and
+          protection status.</td></tr>
+  <tr><th>Binding request</th>
+      <td>Where you bind a passport record to a physical battery, the battery identifier and BMS device
+          identifier are associated with each other in the passport service.</td></tr>
+  <tr><th>App information</th>
+      <td>The App’s name and version, so that uploaded records can be attributed to a client version.</td></tr>
+</table>
+<p>
+  Requests are authenticated with the credentials described in clause 4.3 and are sent over HTTPS to the
+  passport service operated for BOBES at <code>bbsbattery.cemiaz.com</code> (or at an address you configure
+  yourself).
+</p>
+
+<h3>6.2 What is not transmitted</h3>
+<p>
+  No contact details, address book entries, photographs, location data, advertising identifier or usage
+  analytics are transmitted. The App does not upload recordings or diagnostic files automatically; those are
+  shared only when the user chooses to share them.
+</p>
+
+<h3>6.3 Purpose, retention and legal basis</h3>
+<p>
+  Passport records are held by BOBES for the purpose of battery traceability, warranty administration and
+  lifecycle compliance, for as long as the battery remains in service and for the period required by
+  applicable product and environmental regulations. The legal basis for this processing is the performance
+  of the traceability obligations that apply to the battery and, where applicable, your consent given by
+  choosing to use the feature.
+</p>
+
+<h3>6.4 Your control</h3>
+<p>
+  You may stop using the passport feature at any time; monitoring functions are unaffected. Deleting the App
+  removes credentials and identifiers held on your device, but does not by itself erase records already
+  stored in the passport service. To request access to, correction of, or deletion of passport records, or
+  to withdraw consent, contact us under clause 12.
+</p>
+
+<h2>7. Third-party services and tracking</h2>
+<ol>
+  <li>No third-party software development kits for analytics, attribution, crash reporting or advertising are integrated into the App.</li>
+  <li>No advertising identifier is read, and no App Tracking Transparency authorisation is requested, as the App does not engage in tracking.</li>
+  <li>We do not sell, rent, license or otherwise disclose information processed by the App.</li>
+  <li>The passport service referred to in clause 6 is operated on behalf of BOBES and processes data only on our instructions.</li>
+  <li>The only other external addresses referenced by the App are this Policy and the support address, which open in the device’s browser.</li>
+  <li>Distribution of the App is undertaken by Apple Inc. Apple may collect information relating to App Store downloads and usage in accordance with <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>. That collection is outside our control and outside the scope of this Policy.</li>
+</ol>
+
+<h2>8. Disclosure</h2>
+<p>
+  Apart from the passport uploads described in clause 6, the App does not transmit data to us, so there is
+  no information derived from the App that we could disclose. Where a user voluntarily provides information
+  to us — for example, a support enquiry accompanied by a diagnostic file — that information is used solely
+  to respond to the enquiry and to provide the requested assistance, and is handled in accordance with
+  clause 10. We may disclose information where required by law or by a competent authority.
+</p>
+
+<h2>9. Retention and deletion</h2>
+<p>
+  Information processed on the device is retained until the user deletes the relevant record within the App
+  or removes the App from the device, at which point it is removed by the operating system. Passport records
+  are retained as described in clause 6.3. Correspondence and any files voluntarily provided to us are
+  retained only for as long as necessary to resolve the matter and to meet our legal obligations, after
+  which they are deleted or de-identified.
+</p>
+
+<h2>10. Children</h2>
+<p>
+  The App is a technical tool intended for the installation, monitoring and servicing of batteries by
+  adults. It is not directed to children, and we do not knowingly collect personal information from
+  children through the App.
+</p>
+
+<h2>11. Your rights</h2>
+<p>
+  You may request access to the information we hold about you, ask that it be corrected or deleted, restrict
+  or object to its processing, or withdraw consent where processing is based on consent. Requests may be
+  made through the contact address in clause 12; we will respond within a reasonable period, ordinarily
+  within 30 days. We handle personal information in accordance with the
+  <em>Personal Information Protection Law of the People’s Republic of China</em> and, where it applies to
+  you, other applicable data protection law.
+</p>
+<p>
+  If you consider that we have not complied with our obligations, please contact us first so that we may
+  address the matter. You may also lodge a complaint with the competent data protection authority in your
+  jurisdiction.
+</p>
+
+<h2>12. Contact</h2>
+<p>
+  Privacy enquiries may be made by email at
+  <a href="mailto:bobes.yepeng@bbsbattery.com">bobes.yepeng@bbsbattery.com</a>
+  or through our website <a href="https://www.bbsbattery.com">www.bbsbattery.com</a>.
+</p>
+
+<h2>13. Changes to this Policy</h2>
+<p>
+  We may amend this Policy from time to time to reflect changes in the App or in applicable law. The
+  current version is the version published at this address, and it replaces any earlier version. Where an
+  amendment materially affects the handling of information, the change will also be noted in the App Store
+  release notes for the relevant release. Continued use of the App following publication of an amended
+  Policy constitutes acceptance of it.
+</p>
+
+<h2>14. Governing law</h2>
+<p>
+  This Policy is governed by the laws of the People’s Republic of China.
+</p>
+
+<footer>
+  <p>BOBES Connect Privacy Policy</p>
+  <p>© Dongguan BOBES New Energy Technology Co., Ltd. All rights reserved.</p>
+</footer>
+
+</div>
+</body>
+</html>

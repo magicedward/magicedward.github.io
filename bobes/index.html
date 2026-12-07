@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BOBES Connect — App Support</title>
+<meta name="description" content="Support page for the BOBES Connect iOS app: connecting to your battery, parameter settings, battery passport, firmware updates, and privacy information.">
+<style>
+  :root{
+    --bg:#ffffff; --fg:#16191d; --muted:#5c6772; --line:#e3e7ec;
+    --card:#f7f8fa; --accent:#0f1216; --accent-fg:#ffffff; --link:#0b5cad;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c1014; --fg:#e8edf2; --muted:#9aa7b4; --line:#232a32;
+      --card:#121821; --accent:#e8edf2; --accent-fg:#0c1014; --link:#6fb0ff;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    padding:0 20px 80px;
+  }
+  .wrap{max-width:680px;margin:0 auto}
+  header{padding:64px 0 32px;border-bottom:1px solid var(--line)}
+  .brandmark{
+    display:inline-block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--muted);margin-bottom:14px
+  }
+  h1{font-size:32px;line-height:1.2;margin:0 0 12px;letter-spacing:-.02em}
+  .sub{font-size:17px;color:var(--muted);margin:0}
+  .cards{display:grid;gap:14px;margin:34px 0 0}
+  @media(min-width:600px){.cards{grid-template-columns:1fr 1fr}}
+  a.card{
+    display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:20px;text-decoration:none;color:inherit;transition:border-color .15s ease,transform .15s ease
+  }
+  a.card:hover{border-color:var(--muted);transform:translateY(-1px)}
+  a.card strong{display:block;font-size:16px;margin-bottom:4px}
+  a.card span{font-size:14px;color:var(--muted)}
+  h2{font-size:19px;margin:44px 0 8px}
+  h3{font-size:15px;margin:24px 0 2px}
+  p{margin:8px 0}
+  ol,ul{margin:8px 0;padding-left:22px}
+  li{margin:6px 0}
+  a{color:var(--link);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .kv{border-top:1px solid var(--line);margin-top:30px}
+  .kv div{display:flex;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .kv b{flex:0 0 42%;font-weight:600}
+  .kv span{color:var(--muted)}
+  video{width:100%;max-width:340px;border:1px solid var(--line);border-radius:12px;background:#000;margin:12px 0}
+  footer{margin-top:52px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brandmark">BOBES Connect · iOS</div>
+  <h1>BOBES Connect</h1>
+  <p class="sub">Monitor and configure BOBES lithium batteries over Bluetooth — state of charge,
+    cell balance, temperature, protection status, battery passport and firmware updates in one app.</p>
+</header>
+
+<div class="cards">
+  <a class="card" href="privacy.html">
+    <strong>Privacy Policy →</strong>
+    <span>Monitoring stays on your device; only the optional battery passport uploads readings.</span>
+  </a>
+  <a class="card" href="https://www.bbsbattery.com">
+    <strong>Support &amp; contact →</strong>
+    <span>www.bbsbattery.com · bobes.yepeng@bbsbattery.com</span>
+  </a>
+</div>
+
+<h2>Getting started</h2>
+<ol>
+  <li>Power on the battery (or press the button on its display) so the BMS starts advertising over Bluetooth.</li>
+  <li>Open the app, let it scan, then tap your battery in the list to connect.</li>
+  <li>The app remembers the battery and reconnects to it automatically next time.</li>
+</ol>
+<p>No account or pairing code is needed for monitoring. Bluetooth permission is required; the app never asks to track you.</p>
+
+<h2>Battery passport</h2>
+<p>
+  The passport screen lets you look up a registered battery, bind it to the BMS you are connected to, and
+  upload readings so the pack keeps a traceable lifecycle record. It needs network access and the
+  credentials issued by BOBES; these are preconfigured in the app and can be overridden in the passport
+  settings screen if you have been given different values.
+</p>
+<p>Monitoring, recording and firmware updates do not require the passport feature and work offline.</p>
+
+<h2>Demo video</h2>
+<video src="demo_video.mp4" controls playsinline preload="metadata"></video>
+<p><a href="demo_video.mp4">Open the demo video directly</a> (74 s, portrait screen recording, no sound).</p>
+
+<h2>Troubleshooting</h2>
+
+<h3>My battery does not appear in the scan list</h3>
+<p>Make sure the BMS is powered on and within about 10 metres, and that Bluetooth is enabled for the app in
+  iOS Settings. If another phone is already connected to the same battery, disconnect it first — most BMS
+  modules accept one connection at a time.</p>
+
+<h3>Values look stale or the connection drops</h3>
+<p>Move closer to the battery and avoid thick metal enclosures between phone and pack. Reopen the scan list
+  and reconnect. If it keeps dropping, note the battery model and firmware version and contact support.</p>
+
+<h3>Parameter changes were rejected</h3>
+<p>Writing parameters requires the battery to be in a safe state and, depending on the model, a settings
+  password. Confirm the values against the battery label before writing, and check the model-specific limits
+  in the battery manual.</p>
+
+<h3>The passport screen reports an authentication error</h3>
+<p>The credentials in use are not valid for the passport service. Check the client identifier, secret and
+  service address on the passport settings screen, or reset them to the built-in defaults, then try again.</p>
+
+<h3>A battery is already bound to another record</h3>
+<p>Each BMS device identifier can be bound to one passport record. If the message says the device is already
+  bound, contact BOBES support to release the previous binding before binding it again.</p>
+
+<h2>App details</h2>
+<div class="kv">
+  <div><b>App name</b><span>BOBES Connect</span></div>
+  <div><b>Platform</b><span>iOS, iPhone</span></div>
+  <div><b>Bundle ID</b><span>com.bobes.libatteryconnect</span></div>
+  <div><b>Publisher</b><span>Dongguan BOBES New Energy Technology Co., Ltd.</span></div>
+  <div><b>Data collection</b><span>Optional passport uploads only — see the <a href="privacy.html">privacy policy</a></span></div>
+</div>
+
+<footer>
+  <p>© Dongguan BOBES New Energy Technology Co., Ltd. All rights reserved.</p>
+</footer>
+
+</div>
+</body>
+</html>
