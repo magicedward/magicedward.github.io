@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — Ramcar BMS</title>
-<meta name="description" content="Privacy Policy for the Ramcar BMS iOS application.">
+<meta name="description" content="Privacy Policy for the Ramcar BMS application for Android and iOS.">
 <style>
   :root{
     --bg:#ffffff; --fg:#14171b; --muted:#58626d; --line:#dfe4ea;
@@ -78,18 +78,18 @@
 <header>
   <div class="org">Ramcar</div>
   <h1>Privacy Policy</h1>
-  <p class="doc-type">Ramcar BMS — iOS application</p>
+  <p class="doc-type">Ramcar BMS — Android and iOS application</p>
 </header>
 
 <h2>1. Introduction</h2>
 <p>
   This Privacy Policy explains how Ramcar handles information in connection with the
-  <strong>Ramcar BMS</strong> application for iOS (“the App”). It applies to the App and to support
+  <strong>Ramcar BMS</strong> application for Android and iOS (“the App”). It applies to the App and to support
   provided in connection with it.
 </p>
 
 <h2>2. Publisher</h2>
-<p>The App is published on the Apple App Store by Supercharge Batteries Pty Ltd (Ramcar Group), under the Ramcar brand.</p>
+<p>The App is published on the Google Play Store and the Apple App Store by Supercharge Batteries Pty Ltd (Ramcar Group), under the Ramcar brand.</p>
 
 <h2>3. Scope of information handling</h2>
 <div class="note">
@@ -120,8 +120,8 @@
 
 <h3>4.2 Preferences and connection records</h3>
 <p>
-  The App stores a limited set of settings in the iOS standard preferences store
-  (<code>UserDefaults</code>), namely language selection, display and operating preferences, and the
+  The App stores a limited set of settings in the device standard preferences store
+  (<code>SharedPreferences</code> on Android and <code>UserDefaults</code> on iOS), namely language selection, display and operating preferences, and the
   identifier of the last connected battery. These values are used solely to restore the App to its
   previous state on next launch.
 </p>
@@ -137,7 +137,7 @@
 <p>
   The user may generate a diagnostic summary for the purpose of obtaining technical support. The summary
   is created on the device and is disclosed only where the user elects to send it, for example through the
-  iOS share sheet or by email.
+  system share sheet or by email.
 </p>
 
 <h3>4.5 Label scanning</h3>
@@ -166,11 +166,23 @@
     <th>Camera</th>
     <td>Optional. Used solely where the user elects to scan a QR code on a battery label.</td>
   </tr>
+  <tr>
+    <th>Location (Android 10 and earlier)</th>
+    <td>On older Android versions, the operating system requires the location permission in order to
+        discover nearby Bluetooth Low Energy devices. The App uses it only for BMS discovery and does not
+        use it to determine your location. On Android 11 and later and on iOS, no location permission is
+        required for this purpose.</td>
+  </tr>
+  <tr>
+    <th>Internet and network state</th>
+    <td>Used only to open this Policy and to check network availability. Battery and device data is not
+        transmitted over the internet.</td>
+  </tr>
 </table>
 <p>
-  The App does not request access to contacts, photographs, location, microphone or health data, and does
-  not access the advertising identifier. The App does not request permission to track the user across
-  applications or websites owned by other companies.
+  The App does not request access to contacts, photographs from the photo library, microphone or health
+  data, and does not access the advertising identifier. The App does not request permission to track the
+  user across applications or websites owned by other companies.
 </p>
 
 <h2>6. Third-party services and tracking</h2>
@@ -179,7 +191,7 @@
   <li>No advertising identifier is read, and no App Tracking Transparency authorisation is requested, as the App does not engage in tracking.</li>
   <li>We do not sell, rent, license or otherwise disclose information processed by the App.</li>
   <li>The only external address referenced by the App is this Policy, which opens in the device’s browser.</li>
-  <li>Distribution of the App is undertaken by Apple Inc. Apple may collect information relating to App Store downloads and usage in accordance with <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>. That collection is outside our control and outside the scope of this Policy.</li>
+  <li>The App is distributed through the Google Play Store (Google LLC) and the Apple App Store (Apple Inc.). Each store may collect information relating to downloads and usage in accordance with its own privacy policy — <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a> and <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>. That collection is outside our control and outside the scope of this Policy.</li>
 </ol>
 
 <h2>7. Disclosure</h2>
@@ -225,8 +237,8 @@
 
 <h2>11. Security</h2>
 <p>
-  Information processed by the App remains within the protections applied by iOS to application containers,
-  including device passcode and encryption protections. Communication with the BMS occurs over a local
+  Information processed by the App remains within the protections applied by Android and iOS to application
+  containers, including device lock-screen and encryption protections. Communication with the BMS occurs over a local
   Bluetooth Low Energy link and is not routed through infrastructure operated by us. No method of storage
   or transmission is entirely secure, and we cannot guarantee absolute security of information held on a
   user’s device.
@@ -242,7 +254,7 @@
 <p>
   We may amend this Policy from time to time to reflect changes in the App or in applicable law. The
   current version is the version published at this address, and it replaces any earlier version. Where an
-  amendment materially affects the handling of information, the change will also be noted in the App Store
+  amendment materially affects the handling of information, the change will also be noted in the app store
   release notes for the relevant release. Continued use of the App following publication of an amended
   Policy constitutes acceptance of it.
 </p>
