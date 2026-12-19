@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BMS Connect Apps — Android Downloads</title>
+<meta name="description" content="Download Android apps for monitoring and configuring Bluetooth Low Energy battery management systems (BMS).">
+<style>
+  :root{
+    --bg:#ffffff; --fg:#16191d; --muted:#5c6772; --line:#e3e7ec;
+    --card:#f7f8fa; --accent:#0f1216; --accent-fg:#ffffff; --link:#0b5cad; --brand:#16a34a;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c1014; --fg:#e8edf2; --muted:#9aa7b4; --line:#232a32;
+      --card:#121821; --accent:#e8edf2; --accent-fg:#0c1014; --link:#6fb0ff; --brand:#4ade80;
+    }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;
+    padding:0 20px 80px;
+  }
+  .wrap{max-width:760px;margin:0 auto}
+  header{padding:64px 0 28px;border-bottom:1px solid var(--line)}
+  .brandmark{
+    display:inline-block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--muted);margin-bottom:14px
+  }
+  h1{font-size:32px;line-height:1.2;margin:0 0 12px;letter-spacing:-.02em}
+  .sub{font-size:17px;color:var(--muted);margin:0}
+  .list{display:grid;gap:16px;margin:36px 0 0}
+  a.item{
+    display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:22px 24px;text-decoration:none;color:inherit;transition:border-color .15s ease,transform .15s ease
+  }
+  a.item:hover{border-color:var(--brand);transform:translateY(-2px)}
+  .item .top{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+  .item h2{font-size:21px;margin:0;letter-spacing:-.01em}
+  .item .pkg{font-size:13px;color:var(--muted);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  .item p{font-size:15px;color:var(--muted);margin:8px 0 0}
+  .item .go{display:inline-block;margin-top:14px;font-size:14px;font-weight:600;color:var(--brand)}
+  footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brandmark">Bluetooth BMS Tools · Android</div>
+  <h1>BMS Connect Apps</h1>
+  <p class="sub">Monitor, configure and upgrade Bluetooth Low Energy battery management systems. Choose the app for your battery brand below.</p>
+</header>
+
+<div class="list">
+  <a class="item" href="ramcar.html">
+    <div class="top"><h2>Ramcar BMS</h2><span class="pkg">com.ramcar.libatteryconnect</span></div>
+    <p>For Ramcar lithium batteries. v1.0.1 · Android 7.0+</p>
+    <span class="go">View details &amp; download →</span>
+  </a>
+  <a class="item" href="libatteryconnect.html">
+    <div class="top"><h2>Li Battery Connect</h2><span class="pkg">com.jieli.bmstool</span></div>
+    <p>General-purpose BMS tool. v1.0.0 · Android 7.0+</p>
+    <span class="go">View details &amp; download →</span>
+  </a>
+  <a class="item" href="baintech.html">
+    <div class="top"><h2>Baintech BMS</h2><span class="pkg">com.baintech.libatteryconnect</span></div>
+    <p>For Baintech lithium batteries. v1.0.0 · Android 7.0+</p>
+    <span class="go">View details &amp; download →</span>
+  </a>
+  <a class="item" href="bobes.html">
+    <div class="top"><h2>BOBES Connect</h2><span class="pkg">com.bobes.libatteryconnect</span></div>
+    <p>For BOBES lithium batteries, with battery passport. v1.0.0 · Android 7.0+</p>
+    <span class="go">View details &amp; download →</span>
+  </a>
+</div>
+
+<footer>
+  <p>All apps are signed with the same release key. Data stays on your device — see each app's privacy policy.</p>
+</footer>
+
+</div>
+</body>
+</html>
